@@ -1,10 +1,11 @@
 # 安裝順序
 
 1. node.js
-2. visual Studio Code
-3. mongodb
-4. npm i vue-cli
-5. vue init webpack vue-koa-blog
+2. git
+3. visual Studio Code
+4. mongodb
+5. npm i vue-cli
+6. vue init webpack vue-koa-blog
 
 ...
 
